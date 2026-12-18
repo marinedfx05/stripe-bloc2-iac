@@ -1,0 +1,11 @@
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+secrets.sh
+*.pem
+.env
+*.csv
+.DS_Store
+README-ancien.md
+plan-output.txt
