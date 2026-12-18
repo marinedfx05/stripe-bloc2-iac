@@ -1,0 +1,4 @@
+# Copie ce fichier en terraform.tfvars, puis remplace la valeur.
+# terraform.tfvars ne se pousse jamais sur GitHub (voir .gitignore).
+
+owner = "tonprenom"
