@@ -150,7 +150,7 @@ Ne sont jamais poussés sur GitHub (voir `.gitignore`) : `secrets.sh` (clés AWS
 ## Coût
 
 - Démo : quelques centimes au plus, couverts par l'offre gratuite AWS. Les ressources sont détruites avec `terraform destroy` juste après la vidéo.
-- Architecture complète : estimation mensuelle réalisée avec AWS Pricing Calculator (lien ajouté prochainement).
+- Architecture complète : **14 818 $ par mois** selon AWS Pricing Calculator, plus environ 1 000 $ de réseau, WAF et surveillance, soit **environ 16 000 $ par mois**. [Voir l'estimation AWS Pricing Calculator](https://calculator.aws/#/estimate?id=d641f3cb77e1657e24a7301b9a74e9c1116efdde)
 
 ## Vidéo
 
